@@ -26,12 +26,12 @@
     },
     "repository": {
         "type": "git",
-        "url": "https://github.com/nagisa-win/openclaw-uninstaller.git"
+        "url": "https://github.com/dev-nagisa/openclaw-uninstaller.git"
     },
     "bugs": {
-        "url": "https://github.com/nagisa-win/openclaw-uninstaller/issues"
+        "url": "https://github.com/dev-nagisa/openclaw-uninstaller/issues"
     },
-    "homepage": "https://github.com/nagisa-win/openclaw-uninstaller#readme",
+    "homepage": "https://github.com/dev-nagisa/openclaw-uninstaller#readme",
     "publishConfig": {
         "access": "public"
     }

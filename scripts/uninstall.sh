@@ -1,7 +1,7 @@
 #!/bin/sh
 # OpenClaw Uninstaller - Shell Script
 # Supports: sh, bash, zsh, fish
-# 使用方法: curl -fsSL https://raw.githubusercontent.com/nagisa-win/openclaw-uninstaller/master/scripts/uninstall.sh | sh
+# 使用方法: curl -fsSL https://raw.githubusercontent.com/dev-nagisa/openclaw-uninstaller/master/scripts/uninstall.sh | sh
 
 # 终端颜色
 RED='\033[31m'

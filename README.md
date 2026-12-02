@@ -14,20 +14,20 @@
     <a href="https://www.npmjs.com/package/@steven-y/openclaw-uninstaller">
         <img src="https://img.shields.io/npm/dm/@steven-y/openclaw-uninstaller.svg?style=flat-square&logo=npm" alt="npm downloads"/>
     </a>
-    <a href="https://github.com/nagisa-win/openclaw-uninstaller/stargazers">
-        <img src="https://img.shields.io/github/stars/nagisa-win/openclaw-uninstaller.svg?style=flat-square&logo=github" alt="GitHub stars"/>
+    <a href="https://github.com/dev-nagisa/openclaw-uninstaller/stargazers">
+        <img src="https://img.shields.io/github/stars/dev-nagisa/openclaw-uninstaller.svg?style=flat-square&logo=github" alt="GitHub stars"/>
     </a>
-    <a href="https://github.com/nagisa-win/openclaw-uninstaller/network/members">
-        <img src="https://img.shields.io/github/forks/nagisa-win/openclaw-uninstaller.svg?style=flat-square&logo=github" alt="GitHub forks"/>
+    <a href="https://github.com/dev-nagisa/openclaw-uninstaller/network/members">
+        <img src="https://img.shields.io/github/forks/dev-nagisa/openclaw-uninstaller.svg?style=flat-square&logo=github" alt="GitHub forks"/>
     </a>
-    <a href="https://github.com/nagisa-win/openclaw-uninstaller/issues">
-        <img src="https://img.shields.io/github/issues/nagisa-win/openclaw-uninstaller.svg?style=flat-square&logo=github" alt="GitHub issues"/>
+    <a href="https://github.com/dev-nagisa/openclaw-uninstaller/issues">
+        <img src="https://img.shields.io/github/issues/dev-nagisa/openclaw-uninstaller.svg?style=flat-square&logo=github" alt="GitHub issues"/>
     </a>
-    <a href="https://github.com/nagisa-win/openclaw-uninstaller/blob/master/LICENSE">
-        <img src="https://img.shields.io/github/license/nagisa-win/openclaw-uninstaller.svg?style=flat-square&logo=github" alt="GitHub license"/>
+    <a href="https://github.com/dev-nagisa/openclaw-uninstaller/blob/master/LICENSE">
+        <img src="https://img.shields.io/github/license/dev-nagisa/openclaw-uninstaller.svg?style=flat-square&logo=github" alt="GitHub license"/>
     </a>
-    <a href="https://github.com/nagisa-win/openclaw-uninstaller/commits/master">
-        <img src="https://img.shields.io/github/last-commit/nagisa-win/openclaw-uninstaller.svg?style=flat-square&logo=github" alt="GitHub last commit"/>
+    <a href="https://github.com/dev-nagisa/openclaw-uninstaller/commits/master">
+        <img src="https://img.shields.io/github/last-commit/dev-nagisa/openclaw-uninstaller.svg?style=flat-square&logo=github" alt="GitHub last commit"/>
     </a>
     <a href="https://nodejs.org/">
         <img src="https://img.shields.io/node/v/@steven-y/openclaw-uninstaller.svg?style=flat-square&logo=node.js" alt="Node.js Version"/>
@@ -77,7 +77,7 @@ openclaw-uninstaller
 ### Bash 一键卸载
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/nagisa-win/openclaw-uninstaller/master/scripts/uninstall.sh | sh
+curl -fsSL https://raw.githubusercontent.com/dev-nagisa/openclaw-uninstaller/master/scripts/uninstall.sh | sh
 ```
 
 ## 📋 卸载内容
@@ -154,7 +154,7 @@ curl -fsSL https://raw.githubusercontent.com/nagisa-win/openclaw-uninstaller/mas
 
 ```bash
 # 克隆仓库
-git clone https://github.com/nagisa-win/openclaw-uninstaller.git
+git clone https://github.com/dev-nagisa/openclaw-uninstaller.git
 cd openclaw-uninstaller
 
 # 本地运行
@@ -183,5 +183,5 @@ chmod +x scripts/uninstall.sh
 <p align="center">
     如果这个项目对你有帮助，请给一个 ⭐️ Star！
     <br/>
-    Made with GLM-5 by <a href="https://github.com/nagisa-win">渚酱</a>
+    Made with GLM-5 by <a href="https://github.com/dev-nagisa">渚酱</a>
 </p>
